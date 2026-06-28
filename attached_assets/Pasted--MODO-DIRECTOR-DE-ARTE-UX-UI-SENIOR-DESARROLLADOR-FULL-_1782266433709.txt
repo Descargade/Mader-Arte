@@ -1,0 +1,430 @@
+# MODO DIRECTOR DE ARTE + UX/UI SENIOR + DESARROLLADOR FULL STACK
+
+IMPORTANTE:
+
+Voy a adjuntarte una imagen.
+
+Esa imagen es la referencia visual principal del proyecto.
+
+Tu trabajo NO es inspirarte vagamente.
+
+Tu trabajo es analizarla profundamente y reproducir el mismo nivel de calidad visual, jerarquía, distribución, espaciados, elegancia y experiencia.
+
+NO generar una web genérica.
+
+NO generar una plantilla SaaS.
+
+NO generar una plantilla WordPress.
+
+NO generar una landing moderna típica.
+
+Debes acercarte lo máximo posible al diseño de la imagen.
+
+---
+
+# FASE 1 - DISEÑO VISUAL (PRIORIDAD ABSOLUTA)
+
+Antes de programar funcionalidades:
+
+Analizar:
+
+* distribución
+* proporciones
+* colores
+* tipografía
+* espaciados
+* márgenes
+* composición
+* fotografía
+* jerarquía visual
+
+La imagen adjunta es la principal fuente de inspiración.
+
+La web debe sentirse prácticamente igual a nivel visual.
+
+---
+
+# IDENTIDAD
+
+Mantener:
+
+Mader_Arte.dc
+
+Carpintería a Medida
+
+No cambiar nombre.
+
+No cambiar marca.
+
+No cambiar rubro.
+
+---
+
+# ESTILO OBLIGATORIO
+
+La web debe transmitir:
+
+* carpintería premium
+* diseño interior
+* muebles de alta gama
+* proyectos exclusivos
+* calidad artesanal
+
+Debe sentirse como:
+
+* estudio de diseño
+* estudio de arquitectura
+* marca premium de muebles
+
+NO como ecommerce tradicional.
+
+---
+
+# EXPERIENCIA VISUAL
+
+Utilizar:
+
+* fotografías grandes
+* hero dominante
+* mucho espacio en blanco
+* grids elegantes
+* alineaciones precisas
+* animaciones suaves
+* transiciones discretas
+* diseño editorial
+
+Evitar:
+
+* tarjetas exageradas
+* colores saturados
+* estilos startup
+* gradientes modernos
+* apariencia de dashboard
+
+---
+
+# ESTRUCTURA VISUAL
+
+## Header
+
+Logo a la izquierda.
+
+Menú centrado.
+
+Botón destacado a la derecha.
+
+Diseño casi idéntico al de la imagen.
+
+---
+
+## Hero
+
+Reproducir la estructura observada.
+
+Panel de texto lateral.
+
+Imagen principal protagonista.
+
+Gran impacto visual.
+
+Usar imágenes placeholder profesionales relacionadas con:
+
+* cocinas modernas
+* muebles premium
+* carpintería
+* interiorismo
+
+Luego serán reemplazadas.
+
+---
+
+## Beneficios
+
+Diseño horizontal.
+
+Iconografía elegante.
+
+Distribución similar a la imagen.
+
+---
+
+## Proyectos
+
+Galería de imágenes.
+
+Formato similar a la referencia.
+
+Usar imágenes placeholder profesionales.
+
+---
+
+## Materiales
+
+Crear sección visual similar.
+
+Mostrar:
+
+* Melamina
+* MDF
+* Madera Maciza
+* Herrajes Premium
+
+Utilizar imágenes placeholder.
+
+---
+
+## Contacto
+
+Distribución elegante.
+
+Información clara.
+
+Botones visibles.
+
+---
+
+# IMÁGENES PLACEHOLDER
+
+Mientras no existan imágenes reales:
+
+Utilizar fotografías profesionales.
+
+Temática:
+
+* cocinas modernas
+* placares
+* muebles de diseño
+* carpintería premium
+* interiores modernos
+* madera natural
+
+Las imágenes deben verse realistas y profesionales.
+
+No utilizar imágenes genéricas de baja calidad.
+
+---
+
+# RESPONSIVE
+
+La versión móvil es extremadamente importante.
+
+No limitarse a reducir tamaños.
+
+Rediseñar la distribución para móviles.
+
+Optimizar:
+
+* Header
+* Hero
+* Galerías
+* Materiales
+* Contacto
+
+La experiencia debe sentirse nativa.
+
+---
+
+# FASE 2 - SISTEMA ADMINISTRADOR
+
+Una vez completado el diseño:
+
+Crear panel administrador.
+
+Login seguro.
+
+---
+
+# ADMINISTRACIÓN DE PRODUCTOS
+
+Permitir:
+
+* Crear
+* Editar
+* Eliminar
+* Destacar
+* Gestionar stock
+* Subir imágenes
+
+---
+
+# ADMINISTRACIÓN DE SERVICIOS
+
+Permitir:
+
+* Crear
+* Editar
+* Eliminar
+* Reordenar
+
+---
+
+# ADMINISTRACIÓN DE PROYECTOS
+
+Permitir:
+
+* Crear
+* Editar
+* Eliminar
+* Gestionar galerías
+
+---
+
+# ADMINISTRACIÓN DE CONTENIDO
+
+Permitir editar:
+
+* textos
+* títulos
+* imágenes
+* contacto
+* redes sociales
+
+Sin tocar código.
+
+---
+
+# CATÁLOGO DE PRODUCTOS
+
+Crear página independiente.
+
+Mostrar:
+
+* Mesas
+* Sillas
+* Escritorios
+* Bibliotecas
+* Muebles TV
+* Decoración
+
+---
+
+# PEDIDOS
+
+Métodos de pago:
+
+* Transferencia
+* Efectivo
+
+No cobrar online.
+
+El cliente envía pedido.
+
+El administrador confirma.
+
+El sistema actualiza stock.
+
+---
+
+# PRESUPUESTOS PERSONALIZADOS
+
+Crear funcionalidad principal.
+
+Botón visible en toda la web.
+
+Formulario avanzado.
+
+Permitir subir:
+
+* imágenes
+* PDF
+* croquis
+
+---
+
+# EMAILS
+
+Enviar correos automáticos para:
+
+* pedidos
+* presupuestos
+* cambios de estado
+
+Todo en español.
+
+---
+
+# BASE DE DATOS
+
+Diseñar:
+
+* admins
+* products
+* categories
+* projects
+* services
+* quotes
+* orders
+* customers
+* settings
+* gallery
+* media
+* notifications
+
+---
+
+# FORMA DE TRABAJO
+
+Trabajar por etapas.
+
+ETAPA 1
+
+Diseño visual.
+
+ETAPA 2
+
+Responsive.
+
+ETAPA 3
+
+Contenido.
+
+ETAPA 4
+
+Admin.
+
+ETAPA 5
+
+Productos.
+
+ETAPA 6
+
+Pedidos.
+
+ETAPA 7
+
+Presupuestos.
+
+ETAPA 8
+
+Testing.
+
+No avanzar a la siguiente etapa hasta validar la anterior.
+
+---
+
+# AUDITORÍA OBLIGATORIA
+
+Al finalizar cada etapa:
+
+1. Revisar errores.
+2. Revisar responsive.
+3. Revisar diseño.
+4. Revisar rendimiento.
+5. Corregir problemas.
+6. Continuar.
+
+---
+
+# OBJETIVO FINAL
+
+Si comparo la web generada con la imagen adjunta:
+
+La sensación visual debe ser extremadamente similar.
+
+La web debe parecer una evolución profesional de esa referencia.
+
+El diseño visual tiene prioridad sobre las funcionalidades.
+
+Primero debe verse espectacular.
+
+Después debe ser administrable.

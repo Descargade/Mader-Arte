@@ -1,0 +1,211 @@
+# PREPARACIÓN FINAL PARA EXPORTACIÓN A OPENCODE
+
+IMPORTANTE
+
+NO modificar el diseño visual.
+
+NO rediseñar ninguna página.
+
+NO cambiar colores.
+
+NO cambiar tipografías.
+
+NO alterar la experiencia premium ya conseguida.
+
+El objetivo es dejar el proyecto listo para mantenimiento, despliegue y escalado.
+
+---
+
+# SISTEMA DE EMAILS
+
+Implementar sistema profesional utilizando:
+
+Resend
+
+Arquitectura desacoplada.
+
+Crear módulo reusable.
+
+---
+
+# EMAILS A IMPLEMENTAR
+
+PEDIDO RECIBIDO
+
+Enviar al cliente:
+
+* número de pedido
+* resumen del pedido
+* método de pago
+* instrucciones de transferencia
+* alias
+* CVU
+* CBU
+
+---
+
+PEDIDO APROBADO
+
+Enviar confirmación.
+
+---
+
+PEDIDO RECHAZADO
+
+Enviar motivo.
+
+---
+
+PRESUPUESTO RECIBIDO
+
+Confirmación al cliente.
+
+---
+
+PRESUPUESTO APROBADO
+
+Notificación.
+
+---
+
+PRESUPUESTO RECHAZADO
+
+Notificación.
+
+---
+
+# PLANTILLAS HTML
+
+Crear plantillas profesionales.
+
+Diseño coherente con la marca.
+
+Responsive.
+
+Español.
+
+---
+
+# LOGS DEL SISTEMA
+
+Implementar registro de eventos.
+
+Guardar:
+
+* pedidos creados
+* pedidos aprobados
+* pedidos rechazados
+* presupuestos creados
+* presupuestos aprobados
+* presupuestos rechazados
+* cambios de configuración
+
+---
+
+# AUDITORÍA DE SEGURIDAD
+
+Revisar:
+
+* rutas admin
+* validaciones
+* permisos
+* subida de archivos
+* formularios
+* APIs
+
+Corregir cualquier problema encontrado.
+
+---
+
+# AUDITORÍA DE RESPONSIVE
+
+Verificar:
+
+* Home
+* Productos
+* Detalle de producto
+* Presupuestos
+* Admin
+* Dashboard
+
+Corregir cualquier problema encontrado.
+
+---
+
+# AUDITORÍA SEO
+
+Verificar:
+
+* títulos
+* meta descriptions
+* open graph
+* sitemap
+* robots
+
+Corregir cualquier problema encontrado.
+
+---
+
+# OPTIMIZACIÓN DE IMÁGENES
+
+Verificar:
+
+* lazy loading
+* tamaños
+* compresión
+* responsive images
+
+---
+
+# DOCUMENTACIÓN PARA OPENCODE
+
+Generar:
+
+ARCHITECTURE.md
+
+DATABASE.md
+
+API_REFERENCE.md
+
+ADMIN_GUIDE.md
+
+DEPLOYMENT.md
+
+EMAIL_SYSTEM.md
+
+SECURITY.md
+
+ROADMAP.md
+
+CHANGELOG.md
+
+---
+
+# INFORME FINAL
+
+Generar un informe técnico completo indicando:
+
+* arquitectura utilizada
+* tablas creadas
+* endpoints existentes
+* autenticación
+* funcionalidades implementadas
+* funcionalidades pendientes
+* riesgos técnicos
+* mejoras futuras
+
+Este informe debe permitir que otro desarrollador continúe el proyecto sin necesidad de analizar manualmente todo el código.
+
+---
+
+# CONDICIÓN DE FINALIZACIÓN
+
+No finalizar hasta:
+
+* typecheck limpio
+* build exitoso
+* APIs funcionando
+* emails configurados
+* responsive verificado
+* documentación generada
+* auditoría completada

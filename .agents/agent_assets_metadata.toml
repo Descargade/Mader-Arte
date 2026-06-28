@@ -1,0 +1,50 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "A-gRqbvIHYFmYLqOfISd8"
+uri = "file://artifacts/mader-arte/public/images/hero.png"
+type = "image"
+title = "Modern luxury kitchen interior"
+
+[[generated]]
+id = "mneFM-d6K0gm3A8hFRN4Y"
+uri = "file://artifacts/mader-arte/public/images/project-kitchen.png"
+type = "image"
+title = "Modern kitchen design"
+
+[[generated]]
+id = "HvBzN8jgp_oexURDKijXZ"
+uri = "file://artifacts/mader-arte/public/images/project-wardrobe.png"
+type = "image"
+title = "Walk in wardrobe"
+
+[[generated]]
+id = "FCdp_AJjGWXf28k55CHJT"
+uri = "file://artifacts/mader-arte/public/images/project-tv.png"
+type = "image"
+title = "Living room TV unit"
+
+[[generated]]
+id = "Ne-4cGeNRPf1AUja5lP9J"
+uri = "file://artifacts/mader-arte/public/images/project-vanity.png"
+type = "image"
+title = "Bathroom vanity"
+
+[[generated]]
+id = "B3FGvv4nNjU_yhwxaFV0d"
+uri = "file://artifacts/mader-arte/public/images/mat-wood.png"
+type = "image"
+title = "Solid wood texture"
+
+[[generated]]
+id = "qlgk3nTLteInVim71lMbA"
+uri = "file://artifacts/mader-arte/public/images/mat-hardware.png"
+type = "image"
+title = "Premium hardware"
+
+[[generated]]
+id = "snzDWVe1sMh1Nx7lJr8Xj"
+uri = "file://artifacts/mader-arte/public/images/mat-mdf.png"
+type = "image"
+title = "Lacquered MDF texture"

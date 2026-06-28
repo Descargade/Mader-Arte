@@ -1,0 +1,432 @@
+# MODO EXPANSIÓN DE FUNCIONALIDADES
+
+IMPORTANTE
+
+NO modificar el diseño actual.
+
+NO rediseñar la home.
+
+NO cambiar la estructura visual.
+
+NO modificar la identidad visual.
+
+NO cambiar colores.
+
+NO cambiar tipografías.
+
+NO cambiar espaciados.
+
+NO modificar el aspecto premium ya logrado.
+
+La prioridad ahora es agregar funcionalidades manteniendo exactamente el diseño actual.
+
+---
+
+# OBJETIVO
+
+Convertir la web actual en una plataforma administrable completa para Mader_Arte.dc.
+
+La experiencia visual debe mantenerse intacta.
+
+Las nuevas funcionalidades deben integrarse respetando el diseño existente.
+
+---
+
+# SISTEMA DE AUTENTICACIÓN
+
+Crear login administrador.
+
+Acceso privado.
+
+Protección de rutas.
+
+Cerrar sesión.
+
+Recuperar contraseña.
+
+---
+
+# PANEL ADMINISTRADOR
+
+Crear portal privado.
+
+Acceso mediante:
+
+/admin
+
+Diseño coherente con la identidad de la marca.
+
+No estilo SaaS genérico.
+
+---
+
+# DASHBOARD
+
+Mostrar:
+
+* Presupuestos recibidos
+* Pedidos pendientes
+* Productos publicados
+* Servicios publicados
+* Proyectos publicados
+* Consultas recibidas
+
+Actividad reciente.
+
+---
+
+# GESTIÓN DE PRODUCTOS
+
+Crear módulo completo.
+
+Permitir:
+
+* Crear producto
+* Editar producto
+* Eliminar producto
+* Duplicar producto
+* Activar o desactivar producto
+* Destacar producto
+
+Cada producto tendrá:
+
+* Nombre
+* Precio
+* Descripción
+* Categoría
+* Imágenes
+* Estado
+* Stock
+
+---
+
+# PRODUCTOS ÚNICOS
+
+Agregar opción:
+
+"Producto único"
+
+Si se vende:
+
+Estado:
+
+VENDIDO
+
+Ocultar botón de compra.
+
+No permitir nuevas solicitudes.
+
+Ideal para:
+
+* mesas artesanales
+* muebles exclusivos
+* piezas únicas
+
+---
+
+# CONTROL DE STOCK
+
+Implementar stock.
+
+Si stock llega a cero:
+
+Mostrar:
+
+AGOTADO
+
+No aceptar pedidos.
+
+---
+
+# CATÁLOGO DE PRODUCTOS
+
+Crear página pública:
+
+/productos
+
+Diseño consistente con la web.
+
+No parecer ecommerce genérico.
+
+Debe parecer catálogo premium.
+
+---
+
+# SISTEMA DE PEDIDOS
+
+Proceso:
+
+1 Cliente selecciona producto.
+
+2 Completa formulario.
+
+3 Se registra pedido.
+
+4 Admin recibe notificación.
+
+5 Admin revisa.
+
+6 Admin aprueba o rechaza.
+
+7 Cliente recibe respuesta.
+
+---
+
+# MÉTODOS DE PAGO
+
+Mostrar:
+
+* Transferencia bancaria
+* Efectivo
+
+No integrar pasarela de pago.
+
+El pago se coordina posteriormente.
+
+---
+
+# PRESUPUESTOS PERSONALIZADOS
+
+Funcionalidad principal.
+
+Crear sección visible en toda la web.
+
+Botón:
+
+PEDIR PRESUPUESTO
+
+---
+
+# FORMULARIO DE PRESUPUESTO
+
+Permitir:
+
+* Nombre
+* Apellido
+* Email
+* Teléfono
+* Ciudad
+* Descripción del proyecto
+* Medidas aproximadas
+* Material deseado
+* Presupuesto estimado
+
+Subida de archivos:
+
+* imágenes
+* PDF
+* croquis
+* renders
+
+---
+
+# PANEL DE PRESUPUESTOS
+
+Estados:
+
+* Nuevo
+* En revisión
+* Presupuestado
+* Aprobado
+* Rechazado
+* Finalizado
+
+Permitir:
+
+* Buscar
+* Filtrar
+* Cambiar estado
+* Agregar observaciones
+
+---
+
+# EMAILS AUTOMÁTICOS
+
+Implementar sistema real.
+
+Utilizar:
+
+Resend
+
+o
+
+Nodemailer
+
+Enviar emails cuando:
+
+* llega un presupuesto
+* cambia estado un presupuesto
+* llega un pedido
+* se aprueba un pedido
+* se rechaza un pedido
+
+Todo en español.
+
+Diseño profesional.
+
+Responsive.
+
+---
+
+# ADMINISTRACIÓN DE PROYECTOS
+
+Permitir:
+
+* Crear proyecto
+* Editar proyecto
+* Eliminar proyecto
+* Subir galería
+* Destacar proyecto
+
+Cada proyecto:
+
+* título
+* descripción
+* imágenes
+* categoría
+* fecha
+
+---
+
+# ADMINISTRACIÓN DE SERVICIOS
+
+Permitir:
+
+* Crear
+* Editar
+* Eliminar
+
+Ejemplos:
+
+* Cocinas
+* Placares
+* Vestidores
+* Oficinas
+* Muebles comerciales
+
+---
+
+# ADMINISTRACIÓN DE CONTENIDO
+
+Permitir modificar:
+
+* Hero principal
+* Textos
+* Información de contacto
+* WhatsApp
+* Redes sociales
+* Footer
+
+Sin tocar código.
+
+---
+
+# SISTEMA DE IMÁGENES
+
+Permitir:
+
+* Subir imágenes
+* Reemplazar imágenes
+* Eliminar imágenes
+
+Optimizar automáticamente.
+
+Generar miniaturas.
+
+---
+
+# NOTIFICACIONES ADMIN
+
+Cuando llegue:
+
+* un presupuesto
+* un pedido
+* una consulta
+
+Mostrar aviso en dashboard.
+
+---
+
+# SEO
+
+Mantener y mejorar:
+
+* meta tags
+* open graph
+* sitemap
+* robots
+
+---
+
+# BASE DE DATOS
+
+Verificar que existan:
+
+admins
+
+products
+
+categories
+
+services
+
+projects
+
+quotes
+
+orders
+
+customers
+
+settings
+
+media
+
+notifications
+
+audit_logs
+
+Crear migraciones necesarias.
+
+---
+
+# TESTING OBLIGATORIO
+
+Después de implementar:
+
+1. Ejecutar pruebas.
+
+2. Detectar errores.
+
+3. Corregir errores.
+
+4. Volver a probar.
+
+5. Confirmar funcionamiento.
+
+---
+
+# AUDITORÍA FINAL
+
+Generar:
+
+CHANGELOG.md
+
+ADMIN_GUIDE.md
+
+DATABASE.md
+
+ROADMAP.md
+
+Indicar:
+
+* funcionalidades implementadas
+* errores encontrados
+* errores corregidos
+* pendientes futuros
+
+No modificar el diseño actual.
+
+No rediseñar la interfaz.
+
+Solo agregar funcionalidades respetando la estética premium ya conseguida.

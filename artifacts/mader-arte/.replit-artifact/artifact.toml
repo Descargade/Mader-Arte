@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Mader_Arte.dc"
+version = "1.0.0"
+id = "artifacts/mader-arte"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22948
+
+[services.development]
+run = "pnpm --filter @workspace/mader-arte run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/mader-arte", "run", "build" ]
+publicDir = "artifacts/mader-arte/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22948"
+BASE_PATH = "/"

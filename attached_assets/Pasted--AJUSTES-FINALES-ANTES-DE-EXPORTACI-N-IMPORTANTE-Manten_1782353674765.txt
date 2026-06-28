@@ -1,0 +1,249 @@
+# AJUSTES FINALES ANTES DE EXPORTACIÓN
+
+IMPORTANTE
+
+Mantener todo el trabajo realizado anteriormente.
+
+No eliminar funcionalidades existentes.
+
+No modificar el diseño visual.
+
+No cambiar la identidad de Mader_Arte.dc.
+
+---
+
+# USUARIO ADMINISTRADOR PRINCIPAL
+
+Verificar el sistema de autenticación.
+
+Crear o actualizar el usuario administrador principal.
+
+Email administrador:
+
+[maderart@gmail.com](mailto:maderart@gmail.com)
+
+Generar o actualizar el seed necesario.
+
+Documentar claramente:
+
+* email administrador
+* ruta de acceso al panel
+* procedimiento para cambiar contraseña
+
+Guardar esta información también en:
+
+ADMIN_GUIDE.md
+
+---
+
+# VERIFICACIÓN DE ACCESO ADMIN
+
+Comprobar:
+
+* login
+* logout
+* recuperación de acceso
+* rutas protegidas
+* persistencia de sesión
+
+Corregir cualquier problema detectado.
+
+---
+
+# CATÁLOGO DE PRODUCTOS
+
+Verificar que exista una página pública completa:
+
+/productos
+
+Esta página debe estar conectada al panel administrador.
+
+Todo producto creado desde Admin debe reflejarse automáticamente en el catálogo público.
+
+Todo producto editado desde Admin debe actualizarse automáticamente.
+
+Todo producto eliminado desde Admin debe desaparecer del catálogo.
+
+---
+
+# DETALLE DE PRODUCTO
+
+Verificar página:
+
+/productos/:id
+
+Debe mostrar:
+
+* imágenes
+* descripción
+* precio
+* disponibilidad
+* categoría
+* estado
+* destacado
+* producto único
+
+---
+
+# INTEGRACIÓN TOTAL ADMIN ↔ WEB
+
+Verificar que desde el panel administrador se pueda gestionar:
+
+PRODUCTOS
+
+* crear
+* editar
+* eliminar
+* destacar
+* ocultar
+* cambiar stock
+
+SERVICIOS
+
+* crear
+* editar
+* eliminar
+
+PROYECTOS
+
+* crear
+* editar
+* eliminar
+
+CONFIGURACIÓN
+
+* datos de contacto
+* WhatsApp
+* email
+* dirección
+* horarios
+* banco
+* alias
+* CVU
+* CBU
+
+Y que todos los cambios impacten inmediatamente en la web pública.
+
+---
+
+# CARGA DE IMÁGENES PROFESIONAL
+
+Eliminar dependencia de URLs manuales donde sea posible.
+
+Permitir:
+
+* subir imagen
+* reemplazar imagen
+* eliminar imagen
+
+Para:
+
+* productos
+* proyectos
+* galería
+* portada
+* hero principal
+
+---
+
+# PÁGINA DE PROYECTOS
+
+Crear una página pública dedicada:
+
+/proyectos
+
+Con:
+
+* filtros
+* galería
+* detalle de proyecto
+* imágenes múltiples
+
+Administrable desde el panel.
+
+---
+
+# PÁGINA DE SERVICIOS
+
+Crear una página pública dedicada:
+
+/servicios
+
+Mostrar:
+
+* cocinas
+* placares
+* vestidores
+* oficinas
+* muebles comerciales
+
+Administrable desde el panel.
+
+---
+
+# PANEL DE NOTIFICACIONES
+
+Crear centro de notificaciones para el administrador.
+
+Mostrar:
+
+* nuevos pedidos
+* nuevos presupuestos
+* cambios de estado
+* comprobantes enviados
+
+Con contador visible.
+
+---
+
+# BACKUP Y MANTENIMIENTO
+
+Generar documentación para:
+
+* exportar base de datos
+* restaurar base de datos
+* migraciones
+* despliegue
+
+---
+
+# DOCUMENTACIÓN PARA OPENCODE
+
+Generar obligatoriamente:
+
+ARCHITECTURE.md
+
+DATABASE.md
+
+API_REFERENCE.md
+
+ADMIN_GUIDE.md
+
+DEPLOYMENT.md
+
+SECURITY.md
+
+ROADMAP.md
+
+CHANGELOG.md
+
+EMAIL_SYSTEM.md
+
+---
+
+# ESTADO FINAL
+
+Antes de finalizar:
+
+* ejecutar build
+* ejecutar typecheck
+* verificar rutas
+* verificar panel admin
+* verificar catálogo
+* verificar productos
+* verificar servicios
+* verificar proyectos
+* verificar pedidos
+* verificar presupuestos
+
+No finalizar hasta que todo funcione correctamente y quede listo para exportación a OpenCode.

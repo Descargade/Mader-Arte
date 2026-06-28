@@ -1,0 +1,351 @@
+# ITERACIÓN DE PERFECCIONAMIENTO PROFESIONAL
+
+IMPORTANTE
+
+NO modificar la estética actual.
+
+NO rediseñar la página.
+
+NO modificar la identidad visual.
+
+NO cambiar colores.
+
+NO cambiar tipografías.
+
+NO alterar la experiencia premium ya conseguida.
+
+El objetivo es mejorar la funcionalidad y la experiencia administrativa.
+
+---
+
+# MEJORAS DEL PANEL ADMINISTRADOR
+
+Convertir el panel administrador en una herramienta profesional de gestión.
+
+---
+
+# DASHBOARD AVANZADO
+
+Agregar métricas:
+
+* Pedidos recibidos
+* Pedidos pendientes
+* Pedidos aprobados
+* Pedidos rechazados
+* Productos vendidos
+* Presupuestos recibidos
+* Presupuestos aprobados
+* Presupuestos pendientes
+
+Gráficos:
+
+* Ventas por mes
+* Pedidos por mes
+* Productos más consultados
+* Servicios más solicitados
+
+Actividad reciente.
+
+---
+
+# CONFIGURACIÓN DE PAGOS
+
+Crear módulo:
+
+Configuración de Pagos
+
+El administrador podrá configurar:
+
+Transferencia Bancaria
+
+* Banco
+* Titular
+* Alias
+* CVU
+* CBU
+* Observaciones
+
+Pago en Efectivo
+
+* Texto personalizado
+
+Toda esta información debe mostrarse automáticamente al cliente cuando realiza un pedido.
+
+---
+
+# COMPROBANTE DE TRANSFERENCIA
+
+Después de realizar un pedido:
+
+El cliente podrá:
+
+* Subir comprobante
+* Adjuntar imagen
+* Adjuntar PDF
+
+Estados:
+
+* Pendiente de comprobante
+* Comprobante enviado
+* Verificando pago
+* Confirmado
+
+El administrador podrá:
+
+* Aprobar comprobante
+* Rechazar comprobante
+* Solicitar nuevo comprobante
+
+---
+
+# PEDIDOS MEJORADOS
+
+Agregar:
+
+Número de pedido automático.
+
+Ejemplo:
+
+PED-000001
+
+PED-000002
+
+PED-000003
+
+---
+
+# HISTORIAL DE PEDIDOS
+
+Guardar:
+
+* fecha
+* hora
+* cliente
+* estado
+* cambios realizados
+
+---
+
+# DETALLE DE PEDIDO
+
+Visualización completa:
+
+* cliente
+* email
+* teléfono
+* ciudad
+* productos
+* cantidad
+* observaciones
+* método de pago
+* comprobante
+
+---
+
+# CATÁLOGO PROFESIONAL
+
+Mejorar catálogo actual.
+
+Agregar:
+
+* filtros avanzados
+* búsqueda
+* categorías
+* destacados
+* productos únicos
+* productos agotados
+
+---
+
+# GALERÍA PROFESIONAL
+
+Cada producto debe permitir:
+
+* múltiples imágenes
+* imagen principal
+* orden de imágenes
+
+Visualización moderna.
+
+Lightbox.
+
+Zoom.
+
+---
+
+# ADMINISTRACIÓN DE IMÁGENES
+
+No depender de URLs manuales.
+
+Implementar subida real de imágenes.
+
+Permitir:
+
+* arrastrar y soltar
+* reemplazar
+* eliminar
+* reordenar
+
+---
+
+# SISTEMA DE CONSULTAS
+
+Agregar botón:
+
+Consultar por WhatsApp
+
+En:
+
+* productos
+* servicios
+* proyectos
+
+Generar mensaje automático.
+
+Ejemplo:
+
+Hola, me interesa este producto:
+[NOMBRE DEL PRODUCTO]
+
+---
+
+# PROYECTOS MEJORADOS
+
+Agregar:
+
+* categoría
+* fecha
+* ubicación
+* descripción completa
+* galería
+
+Mostrar proyectos relacionados.
+
+---
+
+# SERVICIOS MEJORADOS
+
+Agregar:
+
+* imagen destacada
+* descripción larga
+* beneficios
+* tiempo estimado
+
+---
+
+# PRESUPUESTOS AVANZADOS
+
+Permitir al administrador:
+
+* responder presupuestos
+* adjuntar archivos
+* adjuntar PDF
+* agregar observaciones internas
+
+---
+
+# GENERADOR DE PDF
+
+Crear PDF profesional para presupuestos.
+
+Debe incluir:
+
+* logo
+* datos del cliente
+* descripción
+* materiales
+* precio estimado
+* fecha
+
+Descargable.
+
+---
+
+# EMAILS PROFESIONALES
+
+Mejorar plantillas.
+
+Diseño premium.
+
+Enviar:
+
+* pedido recibido
+* pedido aprobado
+* pedido rechazado
+* presupuesto recibido
+* presupuesto aprobado
+* presupuesto rechazado
+
+Todo en español.
+
+---
+
+# CONFIGURACIÓN GENERAL
+
+Desde Admin permitir modificar:
+
+* WhatsApp
+* Email
+* Dirección
+* Horarios
+* Redes sociales
+* Alias
+* CVU
+* CBU
+* Banco
+* Titular
+
+Sin tocar código.
+
+---
+
+# SEO
+
+Agregar:
+
+* título SEO por producto
+* descripción SEO
+* Open Graph por producto
+* Open Graph por proyecto
+
+---
+
+# AUDITORÍA DE ADMINISTRACIÓN
+
+Revisar:
+
+* permisos
+* seguridad
+* formularios
+* validaciones
+* carga de imágenes
+* estados de pedidos
+
+Corregir cualquier problema encontrado.
+
+---
+
+# ENTREGABLE FINAL
+
+Generar:
+
+ADMIN_GUIDE.md
+
+PAYMENTS.md
+
+ORDERS_FLOW.md
+
+DATABASE.md
+
+CHANGELOG.md
+
+Indicar:
+
+* funcionalidades nuevas
+* mejoras realizadas
+* errores encontrados
+* errores corregidos
+* mejoras futuras
+
+Mantener intacto el diseño visual actual.
