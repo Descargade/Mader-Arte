@@ -27,6 +27,7 @@ const AdminOrders = lazy(() => import("@/pages/admin/orders"));
 const AdminSettings = lazy(() => import("@/pages/admin/settings"));
 const AdminCategories = lazy(() => import("@/pages/admin/categories"));
 const AdminMaterials = lazy(() => import("@/pages/admin/materials"));
+const AdminServices = lazy(() => import("@/pages/admin/services"));
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -103,6 +104,9 @@ function Router() {
         </Route>
         <Route path="/admin/materiales">
           <ProtectedRoute><AdminMaterials /></ProtectedRoute>
+        </Route>
+        <Route path="/admin/servicios">
+          <ProtectedRoute><AdminServices /></ProtectedRoute>
         </Route>
 
         <Route component={NotFound} />

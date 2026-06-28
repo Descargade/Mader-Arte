@@ -1,6 +1,6 @@
 import { Link, useLocation } from "wouter";
 import { cn } from "@/lib/utils";
-import { LayoutDashboard, FolderKanban, MessageSquareQuote, Package, ShoppingCart, Settings, LogOut, Tags, Layers } from "lucide-react";
+import { LayoutDashboard, FolderKanban, MessageSquareQuote, Package, ShoppingCart, Settings, LogOut, Tags, Layers, Wrench } from "lucide-react";
 import { useAuth } from "@/contexts/auth-context";
 import { useGetStats, getGetStatsQueryKey } from "@workspace/api-client-react";
 import { Button } from "@/components/ui/button";
@@ -16,6 +16,7 @@ export function AdminLayout({ children, title }: { children: React.ReactNode; ti
     { href: "/admin/productos", label: "Productos", icon: Package },
     { href: "/admin/categorias", label: "Categorías", icon: Tags },
     { href: "/admin/materiales", label: "Materiales", icon: Layers },
+    { href: "/admin/servicios", label: "Servicios", icon: Wrench },
     { href: "/admin/pedidos", label: "Pedidos", icon: ShoppingCart, badge: stats?.pendingOrders },
     { href: "/admin/presupuestos", label: "Presupuestos", icon: MessageSquareQuote, badge: stats?.pendingQuotes },
     { href: "/admin/configuracion", label: "Configuración", icon: Settings },
